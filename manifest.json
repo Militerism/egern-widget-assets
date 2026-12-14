@@ -1,1 +1,1 @@
-{"countries":{"JP":{"name":"Tokyo Tower","square":"jp-square.jpg","wide":"jp-wide.jpg"},"US":{"name":"Statue of Liberty","square":"us-square.jpg","wide":"us-wide.jpg"}},"version":1}
+{"countries": {"HK": {"name": "Hong Kong Skyline", "square": "hk-square.jpg", "wide": "hk-wide.jpg"}, "JP": {"name": "Tokyo Tower", "square": "jp-square.jpg", "wide": "jp-wide.jpg"}, "US": {"name": "Statue of Liberty", "square": "us-square.jpg", "wide": "us-wide.jpg"}}, "version": 2}
